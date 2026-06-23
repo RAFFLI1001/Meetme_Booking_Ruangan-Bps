@@ -1,0 +1,123 @@
+ body {
+      background: linear-gradient(120deg, #2563eb, #9333ea);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+    }
+
+    .login-container {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+      display: flex;
+      overflow: hidden;
+      max-width: 950px;
+      width: 100%;
+      animation: fadeIn 0.8s ease;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Kiri: form */
+    .login-left {
+      flex: 1;
+      padding: 60px 50px;
+    }
+
+    .login-left h3 {
+      font-weight: 700;
+      color: #1e3a8a;
+      margin-bottom: 20px;
+    }
+
+    .login-left .form-control {
+      border: none;
+      border-bottom: 2px solid #ddd;
+      border-radius: 0;
+      box-shadow: none;
+      transition: border-color 0.3s;
+    }
+
+    .login-left .form-control:focus {
+      border-color: #2563eb;
+    }
+
+    .login-left .btn-login {
+      background: linear-gradient(90deg, #2563eb, #4f46e5);
+      color: #fff;
+      border: none;
+      border-radius: 50px;
+      padding: 12px;
+      font-weight: 500;
+      width: 100%;
+      box-shadow: 0 6px 15px rgba(79, 70, 229, 0.4);
+      transition: all 0.3s;
+    }
+
+    .login-left .btn-login:hover {
+      transform: translateY(-2px);
+      opacity: 0.9;
+    }
+
+    .login-left .register-link {
+      font-size: 0.9rem;
+      color: #555;
+      margin-top: 15px;
+    }
+
+    .login-left .register-link a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .login-left .register-link a:hover {
+      text-decoration: underline;
+    }
+
+    /* Kanan: ilustrasi */
+    .login-right {
+      flex: 1;
+      background: linear-gradient(135deg, #2563eb, #9333ea);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+     
+      padding: 0;
+    }
+
+     .login-right img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .alert {
+      border-radius: 10px;
+      padding: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .login-container {
+        flex-direction: column;
+        border-radius: 0;
+        height: 100vh;
+      }
+      .login-right {
+        display: none;
+      }
+    }

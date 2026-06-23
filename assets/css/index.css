@@ -1,0 +1,145 @@
+ body {
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    } 
+
+    nav {
+  background-color: #0059ff  !important; /* warna full solid */
+  backdrop-filter: none; /* matikan blur */
+}
+
+
+    /* HERO */
+    .hero {
+  height: 100vh; 
+  display: flex;
+  align-items: center;
+  background: linear-gradient(145deg,#2563eb,#1e3a8a);
+  color: white;
+  padding-top: 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-img {
+  width: 480px;
+  height: 320px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+/* gambar slider */
+.hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  animation: slide 12s infinite;
+  transition: .3s;
+}
+
+.hero-img img:hover {
+  transform: scale(1.05);
+}
+
+/* urutan gambar */
+.hero-img img:nth-child(1) { animation-delay: 0s; }
+.hero-img img:nth-child(2) { animation-delay: 4s; }
+.hero-img img:nth-child(3) { animation-delay: 8s; }
+
+/* animasi fade */
+@keyframes slide {
+  0%   { opacity: 0; }
+  10%  { opacity: 1; }
+  30%  { opacity: 1; }
+  40%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+
+    /* CARD IMAGE */
+    .image-card:hover .overlay {
+      opacity: 1 !important;
+      transform: scale(1.02);
+    }
+
+    .image-card {
+      cursor: pointer;
+      border-radius: 20px;
+      transition: .3s;
+    }
+
+    .feature-box {
+      transition: .3s;
+    }
+    .feature-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    }
+
+    #btnScrollTop {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      padding: 10px 14px;
+      display: none;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .footer-gov {
+  background: #0f172a;
+}
+
+.footer-top {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.text-footer-muted {
+  color: #9ca3af !important;
+}
+
+.footer-link {
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-sosmed {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  color: #e5e7eb;
+  font-size: 0.85rem;
+}
+
+.footer-sosmed:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #ffffff;
+}
+
+.footer-bottom {
+  background: #020617;
+}
